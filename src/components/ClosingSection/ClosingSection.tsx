@@ -6,7 +6,7 @@ import './ClosingSection.css'
 
 export function ClosingSection({ version }: { version: VersionId }) {
   const [ref, inView] = useInView<HTMLElement>()
-  const { groom, bride, text } = weddingConfig
+  const { text } = weddingConfig
 
   return (
     <section ref={ref} className={`closing section reveal ${inView ? 'is-visible' : ''}`} aria-labelledby="closing-title">

@@ -11,7 +11,7 @@ interface Props {
 
 /** Opening scene: a floating 3D envelope; tapping "Open Invitation" breaks the seal, lifts the flap and raises the card. */
 export function InvitationIntro({ stage, onOpen }: Props) {
-  const { groom, bride, text } = weddingConfig
+  const { text } = weddingConfig
 
   return (
     <section className={`intro intro--${stage}`} aria-label="Wedding invitation envelope">
